@@ -130,7 +130,7 @@ export const Footer: React.FC = () => {
               </li>
               <li>
                 <a
-                  href="https://github.com/shantopaul/SP-Language"
+                  href="https://github.com/splangfoundation/splang"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="hover:text-[#0057FF] dark:hover:text-[#00D1FF] transition-colors flex items-center gap-1.5"

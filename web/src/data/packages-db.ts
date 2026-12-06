@@ -25,7 +25,7 @@ export const PACKAGES: Package[] = [
     totalDownloads: 185000,
     publishedAt: "2026-10-09",
     official: true,
-    repositoryUrl: "https://github.com/shantopaul/SP-Language/tree/main/stdlib/web",
+    repositoryUrl: "https://github.com/splangfoundation/splang/tree/main/stdlib/web",
     dependencies: [],
     versions: [
       {
@@ -71,7 +71,7 @@ fn main() {
     totalDownloads: 118000,
     publishedAt: "2026-10-09",
     official: true,
-    repositoryUrl: "https://github.com/shantopaul/SP-Language/tree/main/stdlib/db",
+    repositoryUrl: "https://github.com/splangfoundation/splang/tree/main/stdlib/db",
     dependencies: [],
     versions: [
       {
