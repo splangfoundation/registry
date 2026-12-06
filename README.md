@@ -10,4 +10,3 @@ Official package registry for the **SP Programming Language (`splang`)**.
 ## Links
 
 - Core toolchain (`spc`, `spm`): https://github.com/splangfoundation/splang
-- Original monorepo history: https://github.com/shantopaul/SP-Language
